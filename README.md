@@ -1,7 +1,7 @@
-## Hi there 👋
-
 <img src="koi/koi.gif" width="256" alt="My koi" />
 
+<!-- koi-line:start -->
+<!-- koi-line:end -->
 <!--
 **DanielM685/DanielM685** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
